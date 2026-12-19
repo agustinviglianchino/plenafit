@@ -133,3 +133,6 @@ footer .w{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 .cta-nota p{color:#fff!important;margin:10px 0 20px!important}
 .cta-nota .btn{background:#0E0E10;color:#fff}
 .volver{display:inline-block;margin-bottom:8px;color:var(--mu);font-size:15px}
+
+.p .alt{font-size:13px;color:var(--mu);margin-top:8px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.p .alt a{margin:0;padding:6px 12px;font-size:13px;border-radius:99px}
